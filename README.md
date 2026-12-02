@@ -4,15 +4,9 @@
 <p align="center"><img src="./atelier/header.463250d6.svg" width="100%" alt="Ronny"/></p>
 
 <p align="center">
-  <a href="https://github.com/ShuraBlack"><img src="./atelier/social-github.5df158ec.svg" height="36" alt="ShuraBlack"/></a>
-</p>
-
-<p align="center">
   <img src="./atelier/stats.16fc293e.svg" width="49%" alt="GitHub stats"/>
   <img src="./atelier/languages.768288f1.svg" width="49%" alt="Top languages"/>
 </p>
-
-<p align="center"><img src="./atelier/activity.ff7a5d7b.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/ShuraBlack/JDAdvanced"><img src="./atelier/repo-1.3357b30c.svg" width="49%" alt="JDAdvanced"/></a>
