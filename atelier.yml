@@ -21,6 +21,7 @@ stack:
   - Social bots
 socials:
   github: ShuraBlack
+repos: [JDAdvanced, JIMA, JWSA, homepage-editor]
 sections:
   - header
   - stats
