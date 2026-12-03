@@ -23,7 +23,6 @@ socials:
   github: ShuraBlack
 sections:
   - header
-  - socials
   - stats
   - repos
   - stack
