@@ -17,6 +17,6 @@
 
 <p align="center"><img src="./atelier/stack.0b43f2f6.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.8af64275.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.d1cfe0d9.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
